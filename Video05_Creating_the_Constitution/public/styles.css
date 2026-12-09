@@ -41,6 +41,8 @@ body {
   display: flex;
   min-height: 5rem;
   align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   border-bottom: 1px solid var(--border);
 }
 
@@ -66,6 +68,39 @@ body {
   line-height: 1;
 }
 
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+}
+
+.site-nav a,
+.site-nav__logout {
+  color: var(--brand-black);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav__logout:hover {
+  color: var(--brand-orange-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.site-nav form {
+  margin: 0;
+}
+
+.site-nav__logout {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
 .site-main {
   display: grid;
   width: min(100% - 3rem, 72rem);
@@ -73,6 +108,11 @@ body {
   align-items: center;
   margin-inline: auto;
   padding-block: 5rem;
+}
+
+.site-main--top {
+  align-items: start;
+  padding-block: 3rem;
 }
 
 .welcome {
@@ -119,6 +159,385 @@ body {
   margin: 0;
 }
 
+.clinic-page {
+  display: grid;
+  width: 100%;
+  gap: 1.5rem;
+}
+
+.dashboard-intro h1,
+.clinic-card h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.045em;
+}
+
+.dashboard-intro > p:last-child {
+  margin-bottom: 0;
+}
+
+.clinic-muted {
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.dashboard-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.dashboard-nav a {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #d6a86a;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--brand-black);
+  font-size: 0.875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.dashboard-nav a:hover {
+  border-color: var(--brand-orange-dark);
+  background: #fff7ed;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.metric-card,
+.clinic-section,
+.clinic-card {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--surface-card);
+  box-shadow: 0 0.5rem 1.5rem rgb(23 23 23 / 4%);
+}
+
+.metric-card > span {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: clamp(1.7rem, 4vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.metric-card strong small {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.metric-card p {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.clinic-section {
+  display: grid;
+  gap: 1rem;
+  scroll-margin-top: 1rem;
+}
+
+.clinic-section h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  letter-spacing: -0.025em;
+}
+
+.clinic-section > .clinic-muted {
+  margin: 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+.section-heading .welcome__eyebrow {
+  margin-bottom: 0.4rem;
+}
+
+.section-heading p:last-child {
+  margin-bottom: 0;
+}
+
+.clinic-form {
+  display: grid;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: #fffcf9;
+}
+
+.form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-grid__wide {
+  grid-column: 1 / -1;
+}
+
+.clinic-form label {
+  display: grid;
+  gap: 0.4rem;
+  color: var(--brand-black);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.clinic-form input:not([type="checkbox"]),
+.clinic-form select,
+.clinic-form textarea,
+.inline-form select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.7rem;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #a8a29e;
+  border-radius: 0.45rem;
+  background: #fff;
+  color: var(--brand-black);
+  font: inherit;
+}
+
+.clinic-form textarea {
+  resize: vertical;
+}
+
+.clinic-form input:focus,
+.clinic-form select:focus,
+.clinic-form textarea:focus,
+.inline-form select:focus,
+.clinic-form button:focus-visible,
+.inline-form button:focus-visible,
+.site-nav a:focus-visible,
+.site-nav__logout:focus-visible,
+.dashboard-nav a:focus-visible,
+.text-link:focus-visible {
+  outline: 3px solid var(--brand-orange-dark);
+  outline-offset: 2px;
+}
+
+.clinic-form fieldset {
+  min-width: 0;
+  max-height: 12rem;
+  overflow: auto;
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.clinic-form legend {
+  padding-inline: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.checkbox-option {
+  display: flex !important;
+  grid-template-columns: auto 1fr;
+  align-items: flex-start;
+  gap: 0.5rem !important;
+  margin-block: 0.4rem;
+  font-weight: 450 !important;
+}
+
+.checkbox-option input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0.2rem 0 0;
+  accent-color: var(--brand-orange-dark);
+}
+
+.clinic-form button,
+.inline-form button {
+  min-height: 2.7rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--brand-black);
+  border-radius: 0.45rem;
+  background: var(--brand-orange);
+  color: var(--brand-black);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.clinic-form button:hover,
+.inline-form button:hover {
+  background: #fb923c;
+}
+
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.inline-form select {
+  width: auto;
+  min-height: 2.4rem;
+}
+
+.inline-form button {
+  min-height: 2.4rem;
+  padding-block: 0.45rem;
+}
+
+.inline-form .button-secondary {
+  border-color: #a8a29e;
+  background: #fff;
+  font-size: 0.85rem;
+}
+
+.record-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.record-card {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.record-card--stack {
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.record-card__content {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.record-card h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1rem;
+}
+
+.record-card h3 a {
+  color: var(--brand-black);
+  text-decoration-color: var(--brand-orange-dark);
+  text-underline-offset: 0.2em;
+}
+
+.record-card p {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.record-card time {
+  display: inline-block;
+  margin-top: 0.4rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.status-badge {
+  flex: 0 0 auto;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid #a8a29e;
+  border-radius: 999px;
+  background: #f5f5f4;
+  color: var(--brand-black);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-badge--active,
+.status-badge--open,
+.status-badge--scheduled {
+  border-color: #86a98a;
+  background: #ecfdf3;
+}
+
+.status-badge--inactive,
+.status-badge--archived,
+.status-badge--cancelled {
+  background: #f5f5f4;
+}
+
+.status-badge--resolved,
+.status-badge--completed {
+  border-color: #d6a86a;
+  background: #fff7ed;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 1rem;
+  border: 1px dashed #a8a29e;
+  border-radius: 0.65rem;
+  color: var(--text-muted);
+}
+
+.text-link {
+  color: var(--brand-orange-dark);
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.login-card {
+  width: min(100%, 32rem);
+  justify-self: center;
+}
+
+.login-card .clinic-form {
+  margin-top: 1rem;
+}
+
+.form-error {
+  padding: 0.75rem;
+  border: 1px solid #b91c1c;
+  border-radius: 0.5rem;
+  background: #fef2f2;
+  color: #7f1d1d;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
 @media (max-width: 30rem) {
   .site-header,
   .site-footer,
@@ -130,7 +549,83 @@ body {
     padding-block: 3rem;
   }
 
+  .site-header {
+    min-height: 4.5rem;
+  }
+
+  .site-nav {
+    gap: 0.75rem;
+  }
+
+  .site-nav a,
+  .site-nav__logout {
+    font-size: 0.82rem;
+  }
+
   .welcome {
     border-radius: 1rem;
+  }
+
+  .site-main--top {
+    padding-block: 1.5rem;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .metric-card {
+    padding: 0.85rem;
+  }
+
+  .metric-card > span,
+  .metric-card p {
+    font-size: 0.78rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid__wide {
+    grid-column: auto;
+  }
+
+  .clinic-form {
+    padding: 0.8rem;
+  }
+
+  .section-heading,
+  .record-card__content {
+    align-items: flex-start;
+  }
+
+  .section-heading {
+    flex-direction: column;
+  }
+
+  .record-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .record-card__content {
+    width: 100%;
+  }
+
+  .inline-form {
+    align-items: stretch;
+  }
+
+  .inline-form select,
+  .inline-form button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (min-width: 31rem) and (max-width: 52rem) {
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

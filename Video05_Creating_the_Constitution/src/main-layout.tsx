@@ -6,9 +6,16 @@ import { MainContent } from './components/main-content';
 type MainLayoutProps = {
   title: string;
   children: ReactNode;
+  authenticated?: boolean;
+  csrfToken?: string;
 };
 
-export function MainLayout({ title, children }: MainLayoutProps): ReactElement {
+export function MainLayout({
+  title,
+  children,
+  authenticated = false,
+  csrfToken,
+}: MainLayoutProps): ReactElement {
   return (
     <html lang="en">
       <head>
@@ -19,8 +26,10 @@ export function MainLayout({ title, children }: MainLayoutProps): ReactElement {
       </head>
       <body>
         <div className="site-shell">
-          <SiteHeader />
-          <MainContent>{children}</MainContent>
+          <SiteHeader authenticated={authenticated} csrfToken={csrfToken} />
+          <MainContent className={authenticated ? 'site-main--top' : undefined}>
+            {children}
+          </MainContent>
           <SiteFooter />
         </div>
       </body>

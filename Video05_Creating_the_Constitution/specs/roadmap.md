@@ -10,7 +10,7 @@
 - Apply orange and black brand colors to the home page.
 - Document local setup and run commands.
 
-## Phase 2: Build core clinic workflows
+## Phase 2: Build core clinic workflows (Complete)
 
 - Add SQLite initialization and configuration.
 - Define the initial agent, ailment, therapy, and appointment data model.
@@ -22,7 +22,7 @@
 - Add appointment creation, scheduling, listing, and status changes.
 - Prevent invalid or conflicting appointments.
 
-## Phase 3: Build the staff dashboard
+## Phase 3: Build the staff dashboard (Complete)
 
 - Summarize agents, ailments, therapies, and upcoming appointments.
 - Use clear navigation and a consistent layout.
