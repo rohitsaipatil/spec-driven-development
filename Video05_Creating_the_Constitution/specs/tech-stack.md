@@ -14,12 +14,14 @@
 - Organize NestJS features by domain: agents, ailments, therapies, appointments, and staff dashboard.
 - Use typed DTOs and framework validation for incoming requests.
 - Use a small, typed persistence layer for SQLite access.
+- Build responsive interfaces from narrow mobile screens through desktop with fluid sizing and content-driven breakpoints; avoid horizontal overflow.
 - Keep application configuration outside committed source files.
 - Separate domain rules from request and presentation concerns.
 
 ## Quality expectations
 
-- Use automated tests for domain rules and critical workflows.
+- Use Vitest for validation tests covering domain rules and critical workflows.
+- Run the test suite with `npm test` (`vitest run`).
 - Use migrations and seed data for reproducible local database setup.
 - Handle validation and persistence errors clearly.
 - Keep dependencies minimal and use established NestJS patterns.

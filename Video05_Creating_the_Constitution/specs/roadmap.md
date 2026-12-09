@@ -5,6 +5,8 @@
 - Confirm the TypeScript build and local scripts.
 - Create the NestJS application entry point.
 - Add a basic health route.
+- Add Vitest tests for the home page and health response.
+- Make the home page responsive from mobile through desktop widths.
 - Document local setup and run commands.
 
 ## Phase 2: Establish SQLite persistence
@@ -36,12 +38,12 @@
 
 - Summarize agents, ailments, therapies, and upcoming appointments.
 - Use clear navigation and a consistent layout.
-- Add responsive, accessible dashboard styles.
+- Ensure dashboard layouts and workflows respond cleanly from mobile through desktop widths.
+- Add accessible dashboard styles.
 
 ## Phase 7: Verify reliability
 
-- Test domain rules and database operations.
-- Test the main HTTP workflows.
+- Use Vitest to test domain rules, database operations, and main HTTP workflows.
 - Improve validation and error states.
 - Verify the build and primary workflows in a modern browser.
 

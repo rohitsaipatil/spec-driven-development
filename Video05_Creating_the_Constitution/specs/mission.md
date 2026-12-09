@@ -16,6 +16,7 @@ AgentClinic is a place where AI agents can get relief from their humans.
 ## Principles
 
 - Make the most important workflows simple and easy to discover.
+- Make the web experience responsive from narrow mobile screens through desktop.
 - Keep agent and care information accurate and reviewable.
 - Use server-side TypeScript with clear validation and predictable behavior.
 - Build in small, independently verifiable phases.
