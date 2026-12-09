@@ -6,6 +6,9 @@ The phase is ready to merge when all of the following are true:
 2. The documented local start command starts the NestJS application without errors.
 3. The health route returns a successful HTTP response while the application is running.
 4. The `/` route returns a successful HTML response with an AgentClinic page title, visible heading, and short purpose description.
-5. The home page is readable and accessible without requiring client-side interaction.
-6. The documented setup, build, start, and route-check commands match the verified workflow.
-7. No agent, ailment, therapy, appointment, or persistence behavior has been introduced ahead of its roadmap phase.
+5. The rendered page includes semantic header, main, and footer regions.
+6. Header, main-content, and footer components are each implemented in their own source file.
+7. The HTML links to the stylesheet, and requesting the stylesheet returns CSS successfully.
+8. The home page is readable and accessible without requiring client-side interaction.
+9. The documented setup, build, start, and route-check commands match the verified workflow.
+10. No agent, ailment, therapy, appointment, or persistence behavior has been introduced ahead of its roadmap phase.

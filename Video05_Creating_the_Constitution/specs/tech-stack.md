@@ -6,7 +6,7 @@
 - Runtime: Node.js
 - Recommended server-side framework: NestJS, for its modular TypeScript architecture and built-in support for structuring validation, routing, and dependency injection.
 - Persistence: SQLite
-- Interface: Server-rendered HTML
+- Interface: Server-rendered HTML with React components written in TSX
 - Browser support: Modern evergreen browsers
 
 ## Application structure

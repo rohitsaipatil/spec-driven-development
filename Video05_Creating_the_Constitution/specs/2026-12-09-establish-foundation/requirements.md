@@ -9,7 +9,9 @@ This is the first implementation phase in the AgentClinic roadmap. The project i
 - Preserve a working TypeScript build.
 - Establish the standard NestJS application structure with minimal dependencies.
 - Provide an application entry point and a basic health route.
-- Provide a minimal server-rendered AgentClinic home page at `/`.
+- Provide a minimal server-rendered AgentClinic home page at `/`, implemented as a React TSX component inside a reusable main layout.
+- Compose the layout from distinct header, main-content, and footer subcomponents, each implemented in its own file.
+- Provide a CSS stylesheet as a static asset and link it from the rendered HTML document.
 - Document local setup, build, start, and route-check steps.
 
 ## Out of Scope
@@ -25,7 +27,9 @@ This is the first implementation phase in the AgentClinic roadmap. The project i
 - Use server-side TypeScript with NestJS, consistent with `specs/tech-stack.md`.
 - Follow the standard NestJS project structure and add only dependencies needed for this foundation.
 - Keep health checking independent of clinic domain data and persistence.
-- Render a simple, accessible home page at `/` that names AgentClinic and briefly explains its purpose.
+- Render a simple, accessible React TSX home page at `/` that names AgentClinic and briefly explains its purpose.
+- Use a reusable layout with distinct header, main-content, and footer subcomponents in separate files: `site-header.tsx`, `main-content.tsx`, and `site-footer.tsx`.
+- Serve and link the stylesheet without requiring client-side JavaScript.
 - Keep the home page informational; it does not introduce clinic workflows or persistent data.
 - Favor small, verifiable changes that prepare for subsequent roadmap phases.
 
