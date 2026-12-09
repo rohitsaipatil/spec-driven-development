@@ -5,6 +5,8 @@
 - Create the project constitution (`252042c`)
 - Add the foundation feature specification (`fb8ad1e`)
 - Complete the foundation phase (`cccf6a8`)
+- Add responsive UI and the changelog workflow (`80d92e4`)
+- Refactor roadmap phases for clarity and organization (`0b26e0b`)
 
 ## 2026-12-08
 

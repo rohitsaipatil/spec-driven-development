@@ -15,6 +15,7 @@
 - Use typed DTOs and framework validation for incoming requests.
 - Use a small, typed persistence layer for SQLite access.
 - Build responsive interfaces from narrow mobile screens through desktop with fluid sizing and content-driven breakpoints; avoid horizontal overflow.
+- Apply the orange-and-black brand palette consistently and maintain accessible text contrast.
 - Keep application configuration outside committed source files.
 - Separate domain rules from request and presentation concerns.
 

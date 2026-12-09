@@ -3,10 +3,10 @@ import { SiteFooter } from './components/site-footer';
 import { SiteHeader } from './components/site-header';
 import { MainContent } from './components/main-content';
 
-interface MainLayoutProps {
+type MainLayoutProps = {
   title: string;
   children: ReactNode;
-}
+};
 
 export function MainLayout({ title, children }: MainLayoutProps): ReactElement {
   return (

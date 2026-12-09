@@ -11,6 +11,7 @@ The phase is ready to merge when all of the following are true:
 7. The HTML links to the stylesheet, and requesting the stylesheet returns CSS successfully.
 8. The home page is readable and accessible without requiring client-side interaction.
 9. At 320px, 768px, and 1280px viewport widths, the home page remains readable and has no horizontal overflow.
-10. `npm test` runs the Vitest suites successfully, including controller checks and HTTP integration checks for the home page, health route, and stylesheet.
-11. The documented setup, build, start, test, and route-check commands match the verified workflow.
-12. No agent, ailment, therapy, appointment, or persistence behavior has been introduced ahead of its roadmap phase.
+10. The page uses orange and black brand colors, with readable text contrast against its backgrounds.
+11. `npm test` runs the Vitest suites successfully, including controller checks and HTTP integration checks for the home page, health route, and stylesheet.
+12. The documented setup, build, start, test, and route-check commands match the verified workflow.
+13. No agent, ailment, therapy, appointment, or persistence behavior has been introduced ahead of its roadmap phase.

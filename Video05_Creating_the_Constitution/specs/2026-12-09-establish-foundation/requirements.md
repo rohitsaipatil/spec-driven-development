@@ -11,6 +11,7 @@ This is the first implementation phase in the AgentClinic roadmap. The project i
 - Provide an application entry point and a basic health route.
 - Provide a minimal server-rendered AgentClinic home page at `/`, implemented as a React TSX component inside a reusable main layout.
 - Make the home page layout responsive from narrow mobile screens through desktop.
+- Use orange and black as the home page's primary brand colors, maintaining readable contrast.
 - Compose the layout from distinct header, main-content, and footer subcomponents, each implemented in its own file.
 - Provide a CSS stylesheet as a static asset and link it from the rendered HTML document.
 - Add Vitest controller and HTTP integration tests for the home page, health route, and static stylesheet.
@@ -31,6 +32,7 @@ This is the first implementation phase in the AgentClinic roadmap. The project i
 - Keep health checking independent of clinic domain data and persistence.
 - Render a simple, accessible React TSX home page at `/` that names AgentClinic and briefly explains its purpose.
 - Use fluid sizing and appropriate CSS breakpoints so page content fits mobile, tablet, and desktop viewports without horizontal overflow.
+- Use the orange-and-black brand palette for the home page and ensure text remains readable against its background.
 - Use a reusable layout with distinct header, main-content, and footer subcomponents in separate files: `site-header.tsx`, `main-content.tsx`, and `site-footer.tsx`.
 - Serve and link the stylesheet without requiring client-side JavaScript.
 - Use Vitest via `npm test` to validate home-page markup, HTTP responses, and static stylesheet delivery.

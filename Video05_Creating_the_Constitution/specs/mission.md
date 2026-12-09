@@ -17,6 +17,7 @@ AgentClinic is a place where AI agents can get relief from their humans.
 
 - Make the most important workflows simple and easy to discover.
 - Make the web experience responsive from narrow mobile screens through desktop.
+- Use orange and black as the primary brand colors with readable contrast.
 - Keep agent and care information accurate and reviewable.
 - Use server-side TypeScript with clear validation and predictable behavior.
 - Build in small, independently verifiable phases.

@@ -7,6 +7,7 @@
 - Add a basic health route.
 - Add Vitest tests for the home page and health response.
 - Make the home page responsive from mobile through desktop widths.
+- Apply orange and black brand colors to the home page.
 - Document local setup and run commands.
 
 ## Phase 2: Build core clinic workflows
@@ -26,6 +27,7 @@
 - Summarize agents, ailments, therapies, and upcoming appointments.
 - Use clear navigation and a consistent layout.
 - Ensure dashboard layouts and workflows respond cleanly from mobile through desktop widths.
+- Apply the orange-and-black brand palette consistently.
 - Add accessible dashboard styles.
 
 ## Phase 4: Verify reliability
