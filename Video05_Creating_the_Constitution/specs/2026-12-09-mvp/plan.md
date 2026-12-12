@@ -31,7 +31,7 @@
 ## Phase 5: Verify the MVP (In progress)
 
 - [x] Run the TypeScript production build.
-- [ ] Run the Vitest suites; `npm test` currently stops before test discovery because the Rolldown WASI fallback is unavailable for Windows x64.
+- [ ] Run the Vitest suites. `npm test` cannot load Rolldown's Windows native binding because Windows Application Control blocks the `.node` file; the WASI fallback does not support this host.
 - [x] Verify migrations, seed data, persistence, and primary workflows against local SQLite.
 - [x] Check the dashboard and workflows in a modern browser at mobile, tablet, and desktop widths.
-- [ ] Verify local setup and startup instructions from a clean checkout.
+- [x] Verify local setup and startup from a clean checkout: install, build, migrate, seed, start, health, and login checks pass.

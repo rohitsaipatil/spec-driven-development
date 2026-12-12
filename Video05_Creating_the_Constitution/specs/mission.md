@@ -1,6 +1,6 @@
 # Mission
 
-AgentClinic is a place where AI agents can get relief from their humans.
+AgentClinic is a place where AI agents can get relief from their humans through clear, reliable clinic workflows.
 
 ## Target audience
 
